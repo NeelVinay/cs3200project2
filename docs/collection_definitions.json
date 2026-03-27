@@ -1,0 +1,145 @@
+{
+  "database": "academic_registry",
+  "note": "3 collections — publications is the main one, with topics/contributions/audits embedded inside it. researchers and roles are separate because they exist on their own.",
+
+  "collections": {
+    "publications": {
+      "description": "Main collection. Each pub has its topics, contributions, and audit records embedded as arrays.",
+      "count": 20,
+      "relationships": {
+        "topics": "Embedded inside the publication (replaces PublicationTopic + Topic tables from SQL)",
+        "contributions": "Embedded, but each one has a researcher_id and role_id pointing to the other collections",
+        "audits": "Embedded, admin info is stored directly here (no separate admin collection)"
+      },
+      "schema": {
+        "_id": "ObjectId",
+        "title": "String, required",
+        "abstract": "String",
+        "publication_year": "Number",
+        "publication_date": "String (ISO date)",
+        "digital_object_identifier": "String, unique — the DOI",
+        "venue_name": "String — journal or conference name",
+        "publication_type": "Journal | Conference | Preprint",
+        "status": "Published | Under Review | Draft",
+        "topics": [
+          {
+            "topic_name": "String",
+            "topic_description": "String",
+            "topic_category": "String (AI, Systems, Biology, etc.)",
+            "date_associated": "String (ISO date)"
+          }
+        ],
+        "contributions": [
+          {
+            "researcher_id": "ObjectId — points to researchers._id",
+            "researcher_name": "String — copied here so I don't have to look it up every time",
+            "role_id": "ObjectId — points to roles._id",
+            "role_name": "String — same idea, copied for convenience",
+            "contribution_notes": "String",
+            "date_recorded": "String (ISO date)",
+            "verification_status": "Unverified | Verified | Rejected | Pending"
+          }
+        ],
+        "audits": [
+          {
+            "administrator_name": "String",
+            "administrator_email": "String",
+            "audit_timestamp": "String (ISO datetime)",
+            "audit_notes": "String"
+          }
+        ]
+      },
+      "example": {
+        "_id": "ObjectId('ccc000000000000000000001')",
+        "title": "Quantum Data Pipelines",
+        "abstract": "A concise study of reproducible data flows using quantum-inspired optimization.",
+        "publication_year": 2025,
+        "publication_date": "2025-11-15",
+        "digital_object_identifier": "10.1000/qdp.2025.001",
+        "venue_name": "Journal of Data Systems",
+        "publication_type": "Journal",
+        "status": "Published",
+        "topics": [
+          {
+            "topic_name": "Data Management",
+            "topic_description": "Techniques for reliable data handling.",
+            "topic_category": "Systems",
+            "date_associated": "2025-11-15"
+          }
+        ],
+        "contributions": [
+          {
+            "researcher_id": "ObjectId('bbb000000000000000000001')",
+            "researcher_name": "Avery Chen",
+            "role_id": "ObjectId('aaa000000000000000000001')",
+            "role_name": "Lead Author",
+            "contribution_notes": "Drafted core methodology section.",
+            "date_recorded": "2025-11-15",
+            "verification_status": "Verified"
+          }
+        ],
+        "audits": [
+          {
+            "administrator_name": "Jordan Lee",
+            "administrator_email": "jordan.lee@acr.edu",
+            "audit_timestamp": "2026-02-21T12:30:00",
+            "audit_notes": "Initial compliance review completed."
+          }
+        ]
+      }
+    },
+
+    "researchers": {
+      "description": "Researcher profiles. Kept separate because they exist independently of any publication.",
+      "count": 15,
+      "schema": {
+        "_id": "ObjectId",
+        "name": "String, required",
+        "email_address": "String, required, unique",
+        "ORCID_identifier": "String, unique (can be null)",
+        "institution": "String, required",
+        "department": "String",
+        "academic_title": "String (e.g. Assistant Professor, PhD Student)",
+        "lab_name": "String",
+        "is_principal_investigator": "Boolean — replaces the PI subclass from the UML"
+      },
+      "example": {
+        "_id": "ObjectId('bbb000000000000000000001')",
+        "name": "Avery Chen",
+        "email_address": "avery.chen@north.edu",
+        "ORCID_identifier": "0000-0002-1234-5678",
+        "institution": "Northeastern University",
+        "department": "Computer Science",
+        "academic_title": "Assistant Professor",
+        "lab_name": "Data Systems Lab",
+        "is_principal_investigator": true
+      }
+    },
+
+    "roles": {
+      "description": "Lookup table for contribution roles. Separate collection so roles aren't duplicated in every publication.",
+      "count": 8,
+      "schema": {
+        "_id": "ObjectId",
+        "role_name": "String, required, unique",
+        "role_description": "String",
+        "role_category": "String (Authorship, Curation, Review, etc.)",
+        "status": "Active | Inactive"
+      },
+      "example": {
+        "_id": "ObjectId('aaa000000000000000000001')",
+        "role_name": "Lead Author",
+        "role_description": "Primary author responsible for manuscript drafting and submission.",
+        "role_category": "Authorship",
+        "status": "Active"
+      }
+    }
+  },
+
+  "design_notes": {
+    "why_embed_in_publications": "Topics, contributions, and audits all belong to a publication — they don't make sense on their own. So I embedded them as arrays instead of having separate collections and junction tables.",
+    "why_researchers_separate": "Researchers have their own profiles and need to be queryable independently. If they were only embedded inside publications you'd have to scan every pub just to list researchers.",
+    "why_roles_separate": "Roles are shared across all contributions. Keeping them in their own collection avoids copying the same role description into every single publication.",
+    "denormalization_tradeoff": "I copied researcher_name and role_name into the contribution subdocs so common queries don't need joins. The downside is if someone's name changes, it'd be stale in old docs — but that's rare enough to not worry about here."
+  }
+}

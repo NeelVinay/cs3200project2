@@ -1,0 +1,58 @@
+[
+  {
+    "_id": { "$oid": "aaa000000000000000000001" },
+    "role_name": "Lead Author",
+    "role_description": "Primary author responsible for manuscript drafting and submission.",
+    "role_category": "Authorship",
+    "status": "Active"
+  },
+  {
+    "_id": { "$oid": "aaa000000000000000000002" },
+    "role_name": "Co-Author",
+    "role_description": "Contributing author who assisted in writing or revising the manuscript.",
+    "role_category": "Authorship",
+    "status": "Active"
+  },
+  {
+    "_id": { "$oid": "aaa000000000000000000003" },
+    "role_name": "Data Curator",
+    "role_description": "Manages and validates datasets used in the research.",
+    "role_category": "Curation",
+    "status": "Active"
+  },
+  {
+    "_id": { "$oid": "aaa000000000000000000004" },
+    "role_name": "Reviewer",
+    "role_description": "Reviews and provides feedback on the manuscript before submission.",
+    "role_category": "Review",
+    "status": "Active"
+  },
+  {
+    "_id": { "$oid": "aaa000000000000000000005" },
+    "role_name": "Methodology Advisor",
+    "role_description": "Designs or advises on research methodology and experimental setup.",
+    "role_category": "Methodology",
+    "status": "Active"
+  },
+  {
+    "_id": { "$oid": "aaa000000000000000000006" },
+    "role_name": "Statistical Analyst",
+    "role_description": "Performs statistical analysis and interprets quantitative results.",
+    "role_category": "Analysis",
+    "status": "Active"
+  },
+  {
+    "_id": { "$oid": "aaa000000000000000000007" },
+    "role_name": "Visualization Designer",
+    "role_description": "Creates figures, charts, and visual representations of data.",
+    "role_category": "Visualization",
+    "status": "Active"
+  },
+  {
+    "_id": { "$oid": "aaa000000000000000000008" },
+    "role_name": "Corresponding Author",
+    "role_description": "Handles communication with the journal and manages the submission process.",
+    "role_category": "Authorship",
+    "status": "Inactive"
+  }
+]

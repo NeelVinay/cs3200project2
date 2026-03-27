@@ -1,0 +1,430 @@
+[
+  {
+    "_id": { "$oid": "ccc000000000000000000001" },
+    "title": "Quantum Data Pipelines",
+    "abstract": "A concise study of reproducible data flows using quantum-inspired optimization.",
+    "publication_year": 2025,
+    "publication_date": "2025-11-15",
+    "digital_object_identifier": "10.1000/qdp.2025.001",
+    "venue_name": "Journal of Data Systems",
+    "publication_type": "Journal",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Data Management", "topic_description": "Techniques for reliable data handling.", "topic_category": "Systems", "date_associated": "2025-11-15" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000001" }, "researcher_name": "Avery Chen", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Drafted core methodology section.", "date_recorded": "2025-11-15", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000002" }, "researcher_name": "Riley Patel", "role_id": { "$oid": "aaa000000000000000000003" }, "role_name": "Data Curator", "contribution_notes": "Validated dataset and cleaned missing values.", "date_recorded": "2025-11-16", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000003" }, "researcher_name": "Sam Morgan", "role_id": { "$oid": "aaa000000000000000000004" }, "role_name": "Reviewer", "contribution_notes": "Reviewed methods section and suggested improvements.", "date_recorded": "2025-11-17", "verification_status": "Pending" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2026-02-21T12:30:00", "audit_notes": "Initial compliance review completed." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000002" },
+    "title": "Edge AI for Health",
+    "abstract": "Preliminary findings on edge inference for clinics in resource-limited settings.",
+    "publication_year": 2026,
+    "publication_date": "2025-11-15",
+    "digital_object_identifier": "10.1000/eaih.2026.002",
+    "venue_name": "ICML Health Workshop",
+    "publication_type": "Conference",
+    "status": "Under Review",
+    "topics": [
+      { "topic_name": "Healthcare AI", "topic_description": "AI methods applied to clinical settings.", "topic_category": "AI", "date_associated": "2025-11-15" },
+      { "topic_name": "Edge Computing", "topic_description": "Computation performed near data sources for low latency.", "topic_category": "Systems", "date_associated": "2025-11-20" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000002" }, "researcher_name": "Riley Patel", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Prepared clinical dataset documentation.", "date_recorded": "2025-11-15", "verification_status": "Pending" },
+      { "researcher_id": { "$oid": "bbb000000000000000000010" }, "researcher_name": "Priya Sharma", "role_id": { "$oid": "aaa000000000000000000006" }, "role_name": "Statistical Analyst", "contribution_notes": "Ran significance tests on patient outcome data.", "date_recorded": "2025-11-18", "verification_status": "Verified" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2026-02-21T13:15:00", "audit_notes": "Checked metadata completeness and DOI formatting." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000003" },
+    "title": "Preprint: Lab Contribution Tracker",
+    "abstract": "A draft proposal for structured contribution tracking in academic labs.",
+    "publication_year": 2025,
+    "publication_date": "2025-12-01",
+    "digital_object_identifier": "10.1000/lct.2025.003",
+    "venue_name": "arXiv",
+    "publication_type": "Preprint",
+    "status": "Draft",
+    "topics": [
+      { "topic_name": "Data Management", "topic_description": "Techniques for reliable data handling.", "topic_category": "Systems", "date_associated": "2025-12-02" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000001" }, "researcher_name": "Avery Chen", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Wrote initial draft and structured contribution model.", "date_recorded": "2025-12-02", "verification_status": "Unverified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000004" },
+    "title": "Scalable Graph Neural Networks for Citation Analysis",
+    "abstract": "A novel approach to scaling GNNs on large citation networks using graph partitioning.",
+    "publication_year": 2025,
+    "publication_date": "2025-06-10",
+    "digital_object_identifier": "10.1000/sgnn.2025.004",
+    "venue_name": "NeurIPS",
+    "publication_type": "Conference",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2025-06-10" },
+      { "topic_name": "Graph Computing", "topic_description": "Processing and analyzing graph-structured data.", "topic_category": "Systems", "date_associated": "2025-06-10" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000007" }, "researcher_name": "Morgan Davis", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Designed the GNN architecture and ran experiments.", "date_recorded": "2025-05-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000009" }, "researcher_name": "Jamie Park", "role_id": { "$oid": "aaa000000000000000000002" }, "role_name": "Co-Author", "contribution_notes": "Implemented graph partitioning algorithms.", "date_recorded": "2025-05-15", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000005" }, "researcher_name": "Taylor Kim", "role_id": { "$oid": "aaa000000000000000000006" }, "role_name": "Statistical Analyst", "contribution_notes": "Performed ablation studies and statistical validation.", "date_recorded": "2025-05-20", "verification_status": "Verified" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2025-07-01T09:00:00", "audit_notes": "Camera-ready version confirmed." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000005" },
+    "title": "Privacy-Preserving Federated Learning in Hospitals",
+    "abstract": "A framework for training models on distributed hospital data without sharing patient records.",
+    "publication_year": 2026,
+    "publication_date": "2026-01-20",
+    "digital_object_identifier": "10.1000/ppfl.2026.005",
+    "venue_name": "Journal of Medical Informatics",
+    "publication_type": "Journal",
+    "status": "Under Review",
+    "topics": [
+      { "topic_name": "Healthcare AI", "topic_description": "AI methods applied to clinical settings.", "topic_category": "AI", "date_associated": "2026-01-20" },
+      { "topic_name": "Privacy", "topic_description": "Techniques for data confidentiality and access control.", "topic_category": "Security", "date_associated": "2026-01-20" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000013" }, "researcher_name": "Eli Tanaka", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Designed federated learning protocol.", "date_recorded": "2025-12-10", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000002" }, "researcher_name": "Riley Patel", "role_id": { "$oid": "aaa000000000000000000005" }, "role_name": "Methodology Advisor", "contribution_notes": "Advised on clinical data handling requirements.", "date_recorded": "2025-12-15", "verification_status": "Pending" },
+      { "researcher_id": { "$oid": "bbb000000000000000000008" }, "researcher_name": "Alex Rivera", "role_id": { "$oid": "aaa000000000000000000003" }, "role_name": "Data Curator", "contribution_notes": "Curated synthetic patient datasets for testing.", "date_recorded": "2025-12-20", "verification_status": "Verified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000006" },
+    "title": "Automated Code Review Using Large Language Models",
+    "abstract": "Evaluating LLM-based tools for detecting bugs and suggesting fixes in pull requests.",
+    "publication_year": 2025,
+    "publication_date": "2025-09-05",
+    "digital_object_identifier": "10.1000/acr.2025.006",
+    "venue_name": "ICSE",
+    "publication_type": "Conference",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Software Engineering", "topic_description": "Practices and tools for building reliable software.", "topic_category": "Engineering", "date_associated": "2025-09-05" },
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2025-09-05" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000006" }, "researcher_name": "Casey Nguyen", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Built the LLM evaluation pipeline.", "date_recorded": "2025-07-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000001" }, "researcher_name": "Avery Chen", "role_id": { "$oid": "aaa000000000000000000005" }, "role_name": "Methodology Advisor", "contribution_notes": "Advised on benchmark selection.", "date_recorded": "2025-07-10", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000012" }, "researcher_name": "Dana Foster", "role_id": { "$oid": "aaa000000000000000000004" }, "role_name": "Reviewer", "contribution_notes": "Reviewed related work section.", "date_recorded": "2025-08-01", "verification_status": "Verified" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2025-09-10T10:00:00", "audit_notes": "Verified author list matches submission." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000007" },
+    "title": "Benchmarking Quantum Error Correction Codes",
+    "abstract": "Systematic comparison of surface codes and color codes for near-term quantum devices.",
+    "publication_year": 2025,
+    "publication_date": "2025-08-20",
+    "digital_object_identifier": "10.1000/bqec.2025.007",
+    "venue_name": "Physical Review A",
+    "publication_type": "Journal",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Quantum Computing", "topic_description": "Computation using quantum mechanical phenomena.", "topic_category": "Physics", "date_associated": "2025-08-20" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000014" }, "researcher_name": "Frankie Okafor", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Ran quantum simulations and wrote manuscript.", "date_recorded": "2025-07-15", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000011" }, "researcher_name": "Chris Wu", "role_id": { "$oid": "aaa000000000000000000005" }, "role_name": "Methodology Advisor", "contribution_notes": "Designed experimental methodology.", "date_recorded": "2025-07-20", "verification_status": "Verified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000008" },
+    "title": "Causal Inference in Observational Health Studies",
+    "abstract": "Applying doubly robust estimators to electronic health record data.",
+    "publication_year": 2025,
+    "publication_date": "2025-10-01",
+    "digital_object_identifier": "10.1000/cioh.2025.008",
+    "venue_name": "Journal of Causal Inference",
+    "publication_type": "Journal",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Healthcare AI", "topic_description": "AI methods applied to clinical settings.", "topic_category": "AI", "date_associated": "2025-10-01" },
+      { "topic_name": "Statistics", "topic_description": "Mathematical analysis of data.", "topic_category": "Mathematics", "date_associated": "2025-10-01" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000005" }, "researcher_name": "Taylor Kim", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Developed the doubly robust estimation framework.", "date_recorded": "2025-09-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000013" }, "researcher_name": "Eli Tanaka", "role_id": { "$oid": "aaa000000000000000000002" }, "role_name": "Co-Author", "contribution_notes": "Provided clinical context and EHR domain expertise.", "date_recorded": "2025-09-10", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000010" }, "researcher_name": "Priya Sharma", "role_id": { "$oid": "aaa000000000000000000007" }, "role_name": "Visualization Designer", "contribution_notes": "Created all figures and causal diagrams.", "date_recorded": "2025-09-15", "verification_status": "Pending" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2025-10-05T14:00:00", "audit_notes": "Ethics approval documentation verified." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000009" },
+    "title": "Real-Time Anomaly Detection in IoT Sensor Networks",
+    "abstract": "A lightweight streaming algorithm for detecting anomalies in industrial sensor deployments.",
+    "publication_year": 2025,
+    "publication_date": "2025-07-12",
+    "digital_object_identifier": "10.1000/rtad.2025.009",
+    "venue_name": "IEEE IoT Journal",
+    "publication_type": "Journal",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Edge Computing", "topic_description": "Computation performed near data sources for low latency.", "topic_category": "Systems", "date_associated": "2025-07-12" },
+      { "topic_name": "Data Management", "topic_description": "Techniques for reliable data handling.", "topic_category": "Systems", "date_associated": "2025-07-12" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000004" }, "researcher_name": "Jordan Lee", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Designed the streaming anomaly detection algorithm.", "date_recorded": "2025-06-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000006" }, "researcher_name": "Casey Nguyen", "role_id": { "$oid": "aaa000000000000000000002" }, "role_name": "Co-Author", "contribution_notes": "Implemented the real-time processing pipeline.", "date_recorded": "2025-06-10", "verification_status": "Verified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000010" },
+    "title": "Transfer Learning for Low-Resource Languages",
+    "abstract": "Fine-tuning multilingual models for NLP tasks in underrepresented languages.",
+    "publication_year": 2025,
+    "publication_date": "2025-05-25",
+    "digital_object_identifier": "10.1000/tllr.2025.010",
+    "venue_name": "ACL",
+    "publication_type": "Conference",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Natural Language Processing", "topic_description": "Computational methods for understanding human language.", "topic_category": "AI", "date_associated": "2025-05-25" },
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2025-05-25" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000013" }, "researcher_name": "Eli Tanaka", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Led the multilingual fine-tuning experiments.", "date_recorded": "2025-04-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000007" }, "researcher_name": "Morgan Davis", "role_id": { "$oid": "aaa000000000000000000005" }, "role_name": "Methodology Advisor", "contribution_notes": "Advised on model selection and evaluation metrics.", "date_recorded": "2025-04-10", "verification_status": "Verified" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2025-06-01T11:00:00", "audit_notes": "Confirmed dataset licensing compliance." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000011" },
+    "title": "Optimizing Database Query Plans with Reinforcement Learning",
+    "abstract": "Using RL agents to learn optimal join orders and index selection strategies.",
+    "publication_year": 2026,
+    "publication_date": "2026-02-15",
+    "digital_object_identifier": "10.1000/odqp.2026.011",
+    "venue_name": "SIGMOD",
+    "publication_type": "Conference",
+    "status": "Under Review",
+    "topics": [
+      { "topic_name": "Data Management", "topic_description": "Techniques for reliable data handling.", "topic_category": "Systems", "date_associated": "2026-02-15" },
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2026-02-15" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000001" }, "researcher_name": "Avery Chen", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Designed the RL-based query optimizer.", "date_recorded": "2025-12-01", "verification_status": "Pending" },
+      { "researcher_id": { "$oid": "bbb000000000000000000015" }, "researcher_name": "Grace Holloway", "role_id": { "$oid": "aaa000000000000000000002" }, "role_name": "Co-Author", "contribution_notes": "Ran TPC-H benchmark experiments.", "date_recorded": "2025-12-10", "verification_status": "Pending" },
+      { "researcher_id": { "$oid": "bbb000000000000000000011" }, "researcher_name": "Chris Wu", "role_id": { "$oid": "aaa000000000000000000004" }, "role_name": "Reviewer", "contribution_notes": "Reviewed experimental methodology.", "date_recorded": "2026-01-05", "verification_status": "Verified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000012" },
+    "title": "Bias Detection in Hiring Algorithms",
+    "abstract": "Auditing machine learning models used in resume screening for demographic bias.",
+    "publication_year": 2025,
+    "publication_date": "2025-04-18",
+    "digital_object_identifier": "10.1000/bdha.2025.012",
+    "venue_name": "FAccT",
+    "publication_type": "Conference",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "AI Ethics", "topic_description": "Fairness, accountability, and transparency in AI systems.", "topic_category": "Ethics", "date_associated": "2025-04-18" },
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2025-04-18" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000007" }, "researcher_name": "Morgan Davis", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Led the bias audit framework design.", "date_recorded": "2025-02-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000005" }, "researcher_name": "Taylor Kim", "role_id": { "$oid": "aaa000000000000000000006" }, "role_name": "Statistical Analyst", "contribution_notes": "Performed disparity impact analysis.", "date_recorded": "2025-02-15", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000012" }, "researcher_name": "Dana Foster", "role_id": { "$oid": "aaa000000000000000000002" }, "role_name": "Co-Author", "contribution_notes": "Contributed literature review on fairness metrics.", "date_recorded": "2025-03-01", "verification_status": "Verified" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2025-04-20T08:30:00", "audit_notes": "IRB exemption documentation archived." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000013" },
+    "title": "Streaming Data Integration for Smart Cities",
+    "abstract": "An architecture for integrating heterogeneous streaming data from urban sensors.",
+    "publication_year": 2025,
+    "publication_date": "2025-03-10",
+    "digital_object_identifier": "10.1000/sdis.2025.013",
+    "venue_name": "VLDB",
+    "publication_type": "Conference",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Data Management", "topic_description": "Techniques for reliable data handling.", "topic_category": "Systems", "date_associated": "2025-03-10" },
+      { "topic_name": "Edge Computing", "topic_description": "Computation performed near data sources for low latency.", "topic_category": "Systems", "date_associated": "2025-03-10" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000011" }, "researcher_name": "Chris Wu", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Designed streaming integration architecture.", "date_recorded": "2025-01-15", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000004" }, "researcher_name": "Jordan Lee", "role_id": { "$oid": "aaa000000000000000000002" }, "role_name": "Co-Author", "contribution_notes": "Contributed signal processing components.", "date_recorded": "2025-01-20", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000003" }, "researcher_name": "Sam Morgan", "role_id": { "$oid": "aaa000000000000000000007" }, "role_name": "Visualization Designer", "contribution_notes": "Created system architecture diagrams.", "date_recorded": "2025-02-01", "verification_status": "Verified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000014" },
+    "title": "Protein Folding Prediction with AlphaFold Extensions",
+    "abstract": "Extending AlphaFold2 with domain-specific constraints for novel protein families.",
+    "publication_year": 2025,
+    "publication_date": "2025-09-30",
+    "digital_object_identifier": "10.1000/pfpa.2025.014",
+    "venue_name": "Nature Methods",
+    "publication_type": "Journal",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Computational Biology", "topic_description": "Using computation to solve biological problems.", "topic_category": "Biology", "date_associated": "2025-09-30" },
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2025-09-30" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000008" }, "researcher_name": "Alex Rivera", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Extended AlphaFold architecture and trained models.", "date_recorded": "2025-08-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000007" }, "researcher_name": "Morgan Davis", "role_id": { "$oid": "aaa000000000000000000005" }, "role_name": "Methodology Advisor", "contribution_notes": "Advised on deep learning architecture choices.", "date_recorded": "2025-08-10", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000010" }, "researcher_name": "Priya Sharma", "role_id": { "$oid": "aaa000000000000000000003" }, "role_name": "Data Curator", "contribution_notes": "Curated protein structure database.", "date_recorded": "2025-08-15", "verification_status": "Verified" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2025-10-02T16:00:00", "audit_notes": "Data sharing agreement compliance verified." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000015" },
+    "title": "Differential Privacy in Recommendation Systems",
+    "abstract": "Incorporating differential privacy guarantees into collaborative filtering algorithms.",
+    "publication_year": 2026,
+    "publication_date": "2026-03-01",
+    "digital_object_identifier": "10.1000/dprs.2026.015",
+    "venue_name": "arXiv",
+    "publication_type": "Preprint",
+    "status": "Draft",
+    "topics": [
+      { "topic_name": "Privacy", "topic_description": "Techniques for data confidentiality and access control.", "topic_category": "Security", "date_associated": "2026-03-01" },
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2026-03-01" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000009" }, "researcher_name": "Jamie Park", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Implemented DP-SGD variants for matrix factorization.", "date_recorded": "2026-02-01", "verification_status": "Unverified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000005" }, "researcher_name": "Taylor Kim", "role_id": { "$oid": "aaa000000000000000000006" }, "role_name": "Statistical Analyst", "contribution_notes": "Analyzed privacy-utility tradeoff curves.", "date_recorded": "2026-02-10", "verification_status": "Unverified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000016" },
+    "title": "Reproducibility in Deep Learning Experiments",
+    "abstract": "A systematic study of factors affecting reproducibility of DL research results.",
+    "publication_year": 2025,
+    "publication_date": "2025-11-01",
+    "digital_object_identifier": "10.1000/rdle.2025.016",
+    "venue_name": "AAAI",
+    "publication_type": "Conference",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2025-11-01" },
+      { "topic_name": "Software Engineering", "topic_description": "Practices and tools for building reliable software.", "topic_category": "Engineering", "date_associated": "2025-11-01" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000006" }, "researcher_name": "Casey Nguyen", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Designed and executed the reproducibility study.", "date_recorded": "2025-09-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000015" }, "researcher_name": "Grace Holloway", "role_id": { "$oid": "aaa000000000000000000003" }, "role_name": "Data Curator", "contribution_notes": "Compiled and organized experiment artifacts.", "date_recorded": "2025-09-10", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000001" }, "researcher_name": "Avery Chen", "role_id": { "$oid": "aaa000000000000000000004" }, "role_name": "Reviewer", "contribution_notes": "Reviewed reproducibility checklist methodology.", "date_recorded": "2025-10-01", "verification_status": "Verified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000017" },
+    "title": "Clinical Trial Outcome Prediction with EHR Data",
+    "abstract": "Predicting clinical trial success using electronic health record features.",
+    "publication_year": 2026,
+    "publication_date": "2026-02-28",
+    "digital_object_identifier": "10.1000/ctop.2026.017",
+    "venue_name": "AMIA Annual Symposium",
+    "publication_type": "Conference",
+    "status": "Under Review",
+    "topics": [
+      { "topic_name": "Healthcare AI", "topic_description": "AI methods applied to clinical settings.", "topic_category": "AI", "date_associated": "2026-02-28" },
+      { "topic_name": "Statistics", "topic_description": "Mathematical analysis of data.", "topic_category": "Mathematics", "date_associated": "2026-02-28" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000002" }, "researcher_name": "Riley Patel", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Developed predictive models using EHR features.", "date_recorded": "2026-01-10", "verification_status": "Pending" },
+      { "researcher_id": { "$oid": "bbb000000000000000000013" }, "researcher_name": "Eli Tanaka", "role_id": { "$oid": "aaa000000000000000000005" }, "role_name": "Methodology Advisor", "contribution_notes": "Guided clinical variable selection.", "date_recorded": "2026-01-15", "verification_status": "Pending" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2026-03-01T10:00:00", "audit_notes": "Checked HIPAA compliance documentation." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000018" },
+    "title": "Energy-Efficient Training of Transformer Models",
+    "abstract": "Reducing the carbon footprint of training large language models through hardware-aware optimization.",
+    "publication_year": 2025,
+    "publication_date": "2025-12-15",
+    "digital_object_identifier": "10.1000/eetm.2025.018",
+    "venue_name": "Green Computing Journal",
+    "publication_type": "Journal",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Machine Learning", "topic_description": "Algorithms that learn from data.", "topic_category": "AI", "date_associated": "2025-12-15" },
+      { "topic_name": "Sustainability", "topic_description": "Reducing environmental impact of computing.", "topic_category": "Ethics", "date_associated": "2025-12-15" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000011" }, "researcher_name": "Chris Wu", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Designed hardware-aware training strategies.", "date_recorded": "2025-10-15", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000014" }, "researcher_name": "Frankie Okafor", "role_id": { "$oid": "aaa000000000000000000006" }, "role_name": "Statistical Analyst", "contribution_notes": "Measured energy consumption across GPU configurations.", "date_recorded": "2025-11-01", "verification_status": "Verified" }
+    ],
+    "audits": []
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000019" },
+    "title": "Multi-Modal Learning for Medical Image Captioning",
+    "abstract": "Combining visual and textual features to generate accurate radiology report summaries.",
+    "publication_year": 2025,
+    "publication_date": "2025-10-20",
+    "digital_object_identifier": "10.1000/mmlm.2025.019",
+    "venue_name": "MICCAI",
+    "publication_type": "Conference",
+    "status": "Published",
+    "topics": [
+      { "topic_name": "Healthcare AI", "topic_description": "AI methods applied to clinical settings.", "topic_category": "AI", "date_associated": "2025-10-20" },
+      { "topic_name": "Natural Language Processing", "topic_description": "Computational methods for understanding human language.", "topic_category": "AI", "date_associated": "2025-10-20" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000010" }, "researcher_name": "Priya Sharma", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Built the multi-modal captioning model.", "date_recorded": "2025-09-01", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000008" }, "researcher_name": "Alex Rivera", "role_id": { "$oid": "aaa000000000000000000003" }, "role_name": "Data Curator", "contribution_notes": "Prepared the radiology image-text pairs dataset.", "date_recorded": "2025-09-10", "verification_status": "Verified" },
+      { "researcher_id": { "$oid": "bbb000000000000000000002" }, "researcher_name": "Riley Patel", "role_id": { "$oid": "aaa000000000000000000004" }, "role_name": "Reviewer", "contribution_notes": "Validated clinical accuracy of generated captions.", "date_recorded": "2025-09-20", "verification_status": "Verified" }
+    ],
+    "audits": [
+      { "administrator_name": "Jordan Lee", "administrator_email": "jordan.lee@acr.edu", "audit_timestamp": "2025-10-25T13:00:00", "audit_notes": "Patient data de-identification confirmed." }
+    ]
+  },
+  {
+    "_id": { "$oid": "ccc000000000000000000020" },
+    "title": "Robust Feature Selection for High-Dimensional Genomic Data",
+    "abstract": "A stability-based approach to selecting informative genes from noisy microarray datasets.",
+    "publication_year": 2026,
+    "publication_date": "2026-03-15",
+    "digital_object_identifier": "10.1000/rfsh.2026.020",
+    "venue_name": "Bioinformatics",
+    "publication_type": "Journal",
+    "status": "Under Review",
+    "topics": [
+      { "topic_name": "Computational Biology", "topic_description": "Using computation to solve biological problems.", "topic_category": "Biology", "date_associated": "2026-03-15" },
+      { "topic_name": "Statistics", "topic_description": "Mathematical analysis of data.", "topic_category": "Mathematics", "date_associated": "2026-03-15" }
+    ],
+    "contributions": [
+      { "researcher_id": { "$oid": "bbb000000000000000000008" }, "researcher_name": "Alex Rivera", "role_id": { "$oid": "aaa000000000000000000001" }, "role_name": "Lead Author", "contribution_notes": "Developed the stability-based feature selection method.", "date_recorded": "2026-01-20", "verification_status": "Pending" },
+      { "researcher_id": { "$oid": "bbb000000000000000000005" }, "researcher_name": "Taylor Kim", "role_id": { "$oid": "aaa000000000000000000006" }, "role_name": "Statistical Analyst", "contribution_notes": "Performed cross-validation and bootstrap analysis.", "date_recorded": "2026-02-01", "verification_status": "Pending" },
+      { "researcher_id": { "$oid": "bbb000000000000000000015" }, "researcher_name": "Grace Holloway", "role_id": { "$oid": "aaa000000000000000000007" }, "role_name": "Visualization Designer", "contribution_notes": "Created feature importance heatmaps and stability plots.", "date_recorded": "2026-02-15", "verification_status": "Unverified" }
+    ],
+    "audits": []
+  }
+]

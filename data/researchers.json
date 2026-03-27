@@ -1,0 +1,167 @@
+[
+  {
+    "_id": { "$oid": "bbb000000000000000000001" },
+    "name": "Avery Chen",
+    "email_address": "avery.chen@north.edu",
+    "ORCID_identifier": "0000-0002-1234-5678",
+    "institution": "Northeastern University",
+    "department": "Computer Science",
+    "academic_title": "Assistant Professor",
+    "lab_name": "Data Systems Lab",
+    "is_principal_investigator": true
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000002" },
+    "name": "Riley Patel",
+    "email_address": "riley.patel@north.edu",
+    "ORCID_identifier": "0000-0003-9876-5432",
+    "institution": "Northeastern University",
+    "department": "Bioinformatics",
+    "academic_title": "Research Scientist",
+    "lab_name": "Health AI Lab",
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000003" },
+    "name": "Sam Morgan",
+    "email_address": "sam.morgan@north.edu",
+    "ORCID_identifier": "0000-0004-2468-1357",
+    "institution": "Northeastern University",
+    "department": "Computer Science",
+    "academic_title": "PhD Student",
+    "lab_name": "Data Systems Lab",
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000004" },
+    "name": "Jordan Lee",
+    "email_address": "jordan.lee@mit.edu",
+    "ORCID_identifier": "0000-0005-1111-2222",
+    "institution": "MIT",
+    "department": "Electrical Engineering",
+    "academic_title": "Associate Professor",
+    "lab_name": "Signal Processing Lab",
+    "is_principal_investigator": true
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000005" },
+    "name": "Taylor Kim",
+    "email_address": "taylor.kim@stanford.edu",
+    "ORCID_identifier": "0000-0006-3333-4444",
+    "institution": "Stanford University",
+    "department": "Statistics",
+    "academic_title": "Postdoctoral Researcher",
+    "lab_name": "Causal Inference Lab",
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000006" },
+    "name": "Casey Nguyen",
+    "email_address": "casey.nguyen@north.edu",
+    "ORCID_identifier": "0000-0007-5555-6666",
+    "institution": "Northeastern University",
+    "department": "Computer Science",
+    "academic_title": "PhD Student",
+    "lab_name": "Data Systems Lab",
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000007" },
+    "name": "Morgan Davis",
+    "email_address": "morgan.davis@cmu.edu",
+    "ORCID_identifier": "0000-0008-7777-8888",
+    "institution": "Carnegie Mellon University",
+    "department": "Machine Learning",
+    "academic_title": "Assistant Professor",
+    "lab_name": "AutoML Lab",
+    "is_principal_investigator": true
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000008" },
+    "name": "Alex Rivera",
+    "email_address": "alex.rivera@north.edu",
+    "ORCID_identifier": "0000-0009-9999-0000",
+    "institution": "Northeastern University",
+    "department": "Biology",
+    "academic_title": "Research Scientist",
+    "lab_name": "Computational Biology Lab",
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000009" },
+    "name": "Jamie Park",
+    "email_address": "jamie.park@gatech.edu",
+    "ORCID_identifier": "0000-0010-1234-0001",
+    "institution": "Georgia Tech",
+    "department": "Computer Science",
+    "academic_title": "PhD Student",
+    "lab_name": "Network Science Lab",
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000010" },
+    "name": "Priya Sharma",
+    "email_address": "priya.sharma@north.edu",
+    "ORCID_identifier": "0000-0011-5678-0002",
+    "institution": "Northeastern University",
+    "department": "Data Science",
+    "academic_title": "Masters Student",
+    "lab_name": "Health AI Lab",
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000011" },
+    "name": "Chris Wu",
+    "email_address": "chris.wu@berkeley.edu",
+    "ORCID_identifier": "0000-0012-9012-0003",
+    "institution": "UC Berkeley",
+    "department": "EECS",
+    "academic_title": "Associate Professor",
+    "lab_name": "Systems Research Lab",
+    "is_principal_investigator": true
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000012" },
+    "name": "Dana Foster",
+    "email_address": "dana.foster@north.edu",
+    "ORCID_identifier": "0000-0013-3456-0004",
+    "institution": "Northeastern University",
+    "department": "Computer Science",
+    "academic_title": "Lecturer",
+    "lab_name": null,
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000013" },
+    "name": "Eli Tanaka",
+    "email_address": "eli.tanaka@uw.edu",
+    "ORCID_identifier": "0000-0014-7890-0005",
+    "institution": "University of Washington",
+    "department": "Biomedical Informatics",
+    "academic_title": "Assistant Professor",
+    "lab_name": "Clinical NLP Lab",
+    "is_principal_investigator": true
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000014" },
+    "name": "Frankie Okafor",
+    "email_address": "frankie.okafor@north.edu",
+    "ORCID_identifier": "0000-0015-2345-0006",
+    "institution": "Northeastern University",
+    "department": "Physics",
+    "academic_title": "PhD Student",
+    "lab_name": "Quantum Computing Lab",
+    "is_principal_investigator": false
+  },
+  {
+    "_id": { "$oid": "bbb000000000000000000015" },
+    "name": "Grace Holloway",
+    "email_address": "grace.holloway@north.edu",
+    "ORCID_identifier": "0000-0016-6789-0007",
+    "institution": "Northeastern University",
+    "department": "Computer Science",
+    "academic_title": "Postdoctoral Researcher",
+    "lab_name": "Data Systems Lab",
+    "is_principal_investigator": false
+  }
+]
