@@ -8,6 +8,13 @@ This is our Project 2 for CS3200, where we took our relational database from Pro
 
 The full business requirements and UML conceptual model are reused from Project 1 and can be found in `docs/`.
 
+
+## Demo video of application
+
+See [youtube-video.md](youtube-video.md) for the demo video link.
+
+
+
 ## How We Designed the Collections
 
 We went with 3 collections. The main one is `publications`, which acts as the root document. Since contributions, topics, and audit records all "belong to" a publication (they can't exist without one), we embedded them directly as arrays inside each publication document. This way we don't need junction tables like we did in SQL.
